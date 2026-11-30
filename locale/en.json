@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Clock-out countdown",
+    "description": "A live countdown in the left sidebar to the next clock-out, with time already worked and today's progress. Start and end times default to 09:00 and 18:00, can be changed on the page, and are stored only in this browser. Open it from the always-visible countdown row above Settings (a clock icon when the sidebar is collapsed to the rail) or from the Clock-out countdown entry in the sidebar. Turning the plugin off removes the row, the entry and the page together.",
+    "detail": "docs/DETAIL.md"
+  }
+}
