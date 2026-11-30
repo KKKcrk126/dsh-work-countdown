@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="左侧栏的倒计时一行，以及带大号倒计时、进度条和上下班时间输入框的下班倒计时整页">
+  <defs>
+    <linearGradient id="wcprev-bg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4F7FC"/>
+      <stop offset="1" stop-color="#E7EDF7"/>
+    </linearGradient>
+    <linearGradient id="wcprev-fill" x1="272" y1="0" x2="566" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3F7BD6"/>
+      <stop offset="1" stop-color="#2E67BE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="300" fill="url(#wcprev-bg)"/>
+
+  <rect x="32" y="32" width="180" height="236" rx="14" fill="#FFFFFF" stroke="#D7DFEC"/>
+  <circle cx="54" cy="58" r="7" fill="#C7D2E3"/>
+  <rect x="68" y="52" width="72" height="12" rx="6" fill="#D7DFEC"/>
+  <rect x="48" y="86" width="148" height="22" rx="8" fill="#EEF3FA"/>
+  <circle cx="62" cy="97" r="5.4" fill="none" stroke="#3F7BD6" stroke-width="1.8"/>
+  <path d="M62 94.2v3.4l2.2 1.3" fill="none" stroke="#3F7BD6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="74" y="91" width="46" height="5.5" rx="2.75" fill="#8FA3BF"/>
+  <rect x="128" y="91" width="56" height="6" rx="3" fill="#3F7BD6"/>
+  <rect x="48" y="126" width="148" height="6" rx="3" fill="#DCE4F0"/>
+  <rect x="48" y="146" width="112" height="6" rx="3" fill="#DCE4F0"/>
+  <rect x="48" y="166" width="128" height="6" rx="3" fill="#DCE4F0"/>
+
+  <rect x="44" y="206" width="156" height="40" rx="10" fill="#F1F6FF" stroke="#BBD3F5"/>
+  <circle cx="62" cy="220" r="6" fill="none" stroke="#2E67BE" stroke-width="2"/>
+  <path d="M62 216.6v3.8l2.6 1.6" fill="none" stroke="#2E67BE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="76" y="215" width="40" height="5.5" rx="2.75" fill="#6E86A8"/>
+  <rect x="120" y="213.5" width="64" height="9" rx="4.5" fill="#2E67BE"/>
+  <rect x="62" y="232" width="118" height="4.6" rx="2.3" fill="#A9BEDA"/>
+  <rect x="52" y="262" width="140" height="6" rx="3" fill="#DCE4F0"/>
+
+  <rect x="232" y="32" width="376" height="236" rx="14" fill="#FFFFFF" stroke="#D7DFEC"/>
+
+  <circle cx="258" cy="62" r="7" fill="none" stroke="#2E67BE" stroke-width="2"/>
+  <path d="M258 58v4l2.8 1.7" fill="none" stroke="#2E67BE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="274" y="58" width="92" height="8" rx="4" fill="#1E2A3A" opacity="0.7"/>
+  <rect x="514" y="52" width="70" height="22" rx="11" fill="#EEF3FA" stroke="#D7DFEC"/>
+  <rect x="528" y="60" width="42" height="5.5" rx="2.75" fill="#8FA3BF"/>
+
+  <rect x="256" y="90" width="328" height="104" rx="12" fill="#F7F9FD" stroke="#E2E9F4"/>
+  <rect x="272" y="102" width="46" height="15" rx="7.5" fill="#DCE9FB"/>
+  <rect x="280" y="107" width="30" height="5" rx="2.5" fill="#2E67BE"/>
+  <rect x="326" y="107" width="54" height="5" rx="2.5" fill="#A9BEDA"/>
+
+  <path d="M275,124 H295 M298,127 V143.0 M298,149.0 V165 M275,168 H295 M272,149.0 V165 M272,127 V143.0" fill="none" stroke="#16233A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M307,124 H327 M330,127 V143.0 M307,146.0 H327 M330,149.0 V165 M307,168 H327" fill="none" stroke="#16233A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="342" cy="138" r="3.4" fill="#16233A"/>
+  <circle cx="342" cy="156" r="3.4" fill="#16233A"/>
+  <path d="M355,124 H375 M378,127 V143.0 M355,146.0 H375 M352,149.0 V165 M355,168 H375" fill="none" stroke="#16233A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M384,127 V143.0 M387,146.0 H407 M410,127 V143.0 M410,149.0 V165" fill="none" stroke="#16233A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="422" cy="138" r="3.4" fill="#16233A"/>
+  <circle cx="422" cy="156" r="3.4" fill="#16233A"/>
+  <path d="M458,127 V143.0 M458,149.0 V165" fill="none" stroke="#16233A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M490,127 V143.0 M490,149.0 V165" fill="none" stroke="#16233A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="272" y="176" width="294" height="7" rx="3.5" fill="#E4EAF3"/>
+  <rect x="272" y="176" width="184" height="7" rx="3.5" fill="url(#wcprev-fill)"/>
+
+  <rect x="256" y="208" width="328" height="46" rx="12" fill="#F7F9FD" stroke="#E2E9F4"/>
+  <rect x="272" y="222" width="34" height="18" rx="6" fill="#FFFFFF" stroke="#CBD7E7"/>
+  <rect x="278" y="228" width="22" height="6" rx="3" fill="#6E86A8"/>
+  <rect x="316" y="222" width="34" height="18" rx="6" fill="#FFFFFF" stroke="#CBD7E7"/>
+  <rect x="322" y="228" width="22" height="6" rx="3" fill="#6E86A8"/>
+  <rect x="362" y="220" width="52" height="22" rx="9" fill="#2E67BE"/>
+  <rect x="374" y="228" width="28" height="6" rx="3" fill="#FFFFFF"/>
+  <rect x="430" y="226" width="140" height="5" rx="2.5" fill="#DCE4F0"/>
+</svg>
